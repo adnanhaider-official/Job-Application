@@ -1,0 +1,50 @@
+/* DASHBOARD */
+
+.dashboard-page {
+    overflow: hidden;
+}
+
+/* HEADER */
+
+.navbar {
+    height: 56px;
+}
+
+/* SIDEBAR */
+
+.dashboard-page .sidebar {
+    height: calc(100vh - 56px);
+    overflow: hidden;
+}
+
+/* CONTENT */
+
+.dashboard-page .main-content {
+    height: calc(100vh - 56px);
+    overflow-y: auto;
+}
+
+/* CARDS */
+
+.dash-card {
+    background: #fff;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.dash-card:hover {
+    transform: translateY(-4px);
+}
+
+/* SIDEBAR LINKS */
+
+.sidebar .list-group-item {
+    border: none;
+    padding: 12px;
+    font-weight: 500;
+}
+
+.sidebar .list-group-item:hover {
+    background: #f8f9fa;
+    color: #ffc107;
+}
