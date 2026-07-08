@@ -37,14 +37,26 @@
 }
 
 /* SIDEBAR LINKS */
-
+/* SIDEBAR LINKS */
 .sidebar .list-group-item {
     border: none;
-    padding: 12px;
-    font-weight: 500;
+    border-radius: 8px;
+    margin-bottom: 4px;
+    color: #333;
+    transition: background .2s, color .2s;
 }
 
-.sidebar .list-group-item:hover {
-    background: #f8f9fa;
-    color: #ffc107;
+.sidebar .list-group-item:hover,
+.sidebar .list-group-item:focus {
+    background: #e7f1ff !important;
+    color: #0b5ed7 !important;
+}
+
+.sidebar .list-group-item.active,
+.sidebar .list-group-item.active:hover,
+.sidebar .list-group-item.active:focus {
+    background: #cfe2ff !important;
+    color: #0b5ed7 !important;
+    font-weight: 600;
+    box-shadow: none;
 }
